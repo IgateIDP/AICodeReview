@@ -1007,6 +1007,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '11243aea33d74bd4606f1c282e5c7b19'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'application'
+                            position: '4'
+                        }
+                    },
+                    {
                         table: 'sys_hub_flow_input'
                         id: '11608552335b8f14606f1c282e5c7b4b'
                         key: {
@@ -1071,6 +1088,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '15243aea33d74bd4606f1c282e5c7b17'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'source_id'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '156e54ff52ff45c68cf7f91e61cbb3ff'
                         key: {
@@ -1108,6 +1142,23 @@ declare global {
                         key: {
                             name: 'x_rptp_ai_code_rev_review_run'
                             element: 'summary'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '19243aea33d74bd4606f1c282e5c7b1c'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'artifact_name'
+                            position: '8'
                         }
                     },
                     {
@@ -1161,6 +1212,40 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '1d243aea33d74bd4606f1c282e5c7b14'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '1d243aea33d74bd4606f1c282e5c7b1a'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'justification'
+                            position: '6'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '1d608552335b8f14606f1c282e5c7b55'
                         key: {
@@ -1184,6 +1269,23 @@ declare global {
                         key: {
                             name: 'x_rptp_ai_code_rev_finding'
                             element: 'artifact_type'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '21939fa233d78fd4606f1c282e5c7b82'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'finished'
+                            position: '4'
                         }
                     },
                     {
@@ -1228,6 +1330,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '24ed79da3397c754606f1c282e5c7baa'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -1240,6 +1343,23 @@ declare global {
                             }
                             element: '.end_split'
                             position: '9'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '25939fa233d78fd4606f1c282e5c7b80'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '2'
                         }
                     },
                     {
@@ -1307,6 +1427,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '28ed79da3397c754606f1c282e5c7ba7'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -1351,6 +1472,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '2ced79da3397c754606f1c282e5c7ba4'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -1371,6 +1493,23 @@ declare global {
                         key: {
                             name: 'x_rptp_ai_code_rev_queue'
                             element: 'state'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '2d939fa233d78fd4606f1c282e5c7b83'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '6'
                         }
                     },
                     {
@@ -2042,6 +2181,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '55243aea33d74bd4606f1c282e5c7bdc'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'state'
+                            position: '14'
+                        }
+                    },
+                    {
                         table: 'sn_nowassist_skill_config_status'
                         id: '555daee0122045738ff43573f93dbb4c'
                         key: {
@@ -2145,6 +2301,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '59243aea33d74bd4606f1c282e5c7bda'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '12'
+                        }
+                    },
+                    {
                         table: 'sys_generative_ai_prompt_config'
                         id: '593f429e0d5d4b2194fc45f8e04d64ad'
                         key: {
@@ -2200,6 +2373,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '5d243aea33d74bd4606f1c282e5c7bd8'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'severity'
+                            position: '10'
+                        }
+                    },
+                    {
                         table: 'sys_ui_section'
                         id: '5dbf1e27c874435db253210a41cfb3ad'
                         key: {
@@ -2243,6 +2433,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '60ed79da3397c754606f1c282e5c7ba3'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -2267,11 +2458,45 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '61939fa233d78fd4606f1c282e5c7be0'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'summary'
+                            position: '12'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '646bb84595ff453bab7226a19bf9ae15'
                         key: {
                             name: 'x_rptp_ai_code_rev_finding'
                             element: 'artifact_name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '65939fa233d78fd4606f1c282e5c7bde'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '10'
                         }
                     },
                     {
@@ -2305,6 +2530,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '68ed79da3397c754606f1c282e5c7ba9'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -2336,6 +2562,23 @@ declare global {
                         key: {
                             name: 'x_rptp_ai_code_rev_finding'
                             element: 'severity'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '69939fa233d78fd4606f1c282e5c7bdc'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'finding_count'
+                            position: '8'
                         }
                     },
                     {
@@ -2383,6 +2626,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '6ced79da3397c754606f1c282e5c7ba6'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -2395,6 +2639,23 @@ declare global {
                             }
                             element: 'started'
                             position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '6d939fa233d78fd4606f1c282e5c7b7d'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'name'
+                            position: '0'
                         }
                     },
                     {
@@ -2912,6 +3173,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '91243aea33d74bd4606f1c282e5c7b18'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '3'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '9161fba318384503b0fab32dbc88da66'
                         key: {
@@ -2935,6 +3213,40 @@ declare global {
                             parent_capability: 'b12d93172c9a43d49721189a636d1bb5'
                             resource_capability: 'd1468f6926e147518da7e653bb426cb7'
                             resource_name: 'gatherScript'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '95243aea33d74bd4606f1c282e5c7b16'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'category'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '95243aea33d74bd4606f1c282e5c7b1d'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '9'
                         }
                     },
                     {
@@ -2979,6 +3291,23 @@ declare global {
                         key: {
                             parent_capability: 'b12d93172c9a43d49721189a636d1bb5'
                             resource_capability: 'b12d93172c9a43d49721189a636d1bb5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '99243aea33d74bd4606f1c282e5c7b1b'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'source_table'
+                            position: '7'
                         }
                     },
                     {
@@ -3068,6 +3397,38 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '9d243aea33d74bd4606f1c282e5c7b19'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                        key: {
+                            name: 'x_rptp_ai_code_rev_waiver'
+                            caption: 'NULL'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_gen_ai_feature_mapping'
                         id: '9dbb2b8bab104248b82f6a5287bbc3e3'
                         key: {
@@ -3150,6 +3511,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'a0ed79da3397c754606f1c282e5c7ba6'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -3161,6 +3523,23 @@ declare global {
                                 }
                             }
                             element: 'application'
+                            position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'a1939fa233d78fd4606f1c282e5c7b81'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'started'
                             position: '3'
                         }
                     },
@@ -3220,6 +3599,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'a5939fa233d78fd4606f1c282e5c7b7f'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'application'
+                            position: '1'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'a5ee6bc597184973b50b7b3de0ba684b'
                         key: {
@@ -3266,6 +3662,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'a9939fa233d78fd4606f1c282e5c7b84'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '7'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'abef099633570354606f1c282e5c7b7e'
                         key: {
@@ -3285,6 +3698,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'aced79da3397c754606f1c282e5c7ba8'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -3297,6 +3711,23 @@ declare global {
                             }
                             element: 'artifact_count'
                             position: '7'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'ad939fa233d78fd4606f1c282e5c7b82'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'status'
+                            position: '5'
                         }
                     },
                     {
@@ -3751,6 +4182,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'd1243aea33d74bd4606f1c282e5c7bdd'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '15'
+                        }
+                    },
+                    {
                         table: 'sys_hub_action_output'
                         id: 'd1532912331b8354606f1c282e5c7bf3'
                         key: {
@@ -3849,6 +4297,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'd5243aea33d74bd4606f1c282e5c7bdb'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'finding'
+                            position: '13'
+                        }
+                    },
+                    {
                         table: 'sys_hub_flow_input'
                         id: 'd5608552335b8f14606f1c282e5c7b51'
                         key: {
@@ -3898,6 +4363,23 @@ declare global {
                         key: {
                             name: 'x_rptp_ai_code_rev_waiver'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'd9243aea33d74bd4606f1c282e5c7bd9'
+                        key: {
+                            sys_ui_section: {
+                                id: '9d24f6ea33d74bd4606f1c282e5c7b1a'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_waiver'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'fingerprint'
+                            position: '11'
                         }
                     },
                     {
@@ -3979,6 +4461,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'e0ed79da3397c754606f1c282e5c7ba8'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -3999,6 +4482,23 @@ declare global {
                         key: {
                             name: 'x_rptp_ai_code_rev_queue'
                             element: 'application'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e1939fa233d78fd4606f1c282e5c7bdf'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '11'
                         }
                     },
                     {
@@ -4092,6 +4592,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'e4ed79da3397c754606f1c282e5c7ba5'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
@@ -4104,6 +4605,23 @@ declare global {
                             }
                             element: 'summary'
                             position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e5939fa233d78fd4606f1c282e5c7bdd'
+                        key: {
+                            sys_ui_section: {
+                                id: '24ed75da3397c754606f1c282e5c7b15'
+                                key: {
+                                    name: 'x_rptp_ai_code_rev_review_run'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'artifact_count'
+                            position: '9'
                         }
                     },
                     {
@@ -4176,6 +4694,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'eced79da3397c754606f1c282e5c7baa'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '24ed75da3397c754606f1c282e5c7b15'
